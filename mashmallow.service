@@ -1,0 +1,14 @@
+[Unit]
+Description=My Custom Processor Binary
+After=network.target nginx.service
+
+[Service]
+WorkingDirectory=/home/nishizaki/Bridge2026/
+ExecStart=/home/nishizaki/Bridge2026/mashmallow
+User=nishizaki
+Group=nishizaki
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
